@@ -1,0 +1,17 @@
+import os
+ENTRY = (
+    "Thank you for turning my green side to the camera; "
+    "my brown leaves appreciate the privacy, "
+    "and my dry soil will keep your secret."
+)
+
+def main():
+    out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(out, exist_ok=True)
+    with open(os.path.join(out, "entry.txt"), "w", encoding="utf-8") as f:
+        f.write(ENTRY + "\n")
+    print(ENTRY)
+
+
+if __name__ == "__main__":
+    main()
