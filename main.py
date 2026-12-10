@@ -1,8 +1,8 @@
 import os
 ENTRY = (
-    "You watered the plastic fern twice this week; "
-    "I admire how carefully you avoid "
-    "playing favourites with the living."
+    "Thank you for misting your face beside me; "
+    "the two drops that missed were "
+    "the highlight of my week."
 )
 
 def main():
