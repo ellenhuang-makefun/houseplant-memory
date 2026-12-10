@@ -1,8 +1,8 @@
 import os
 ENTRY = (
-    "Thank you for turning my green side to the camera; "
-    "my brown leaves appreciate the privacy, "
-    "and my dry soil will keep your secret."
+    "You watered the plastic fern twice this week; "
+    "I admire how carefully you avoid "
+    "playing favourites with the living."
 )
 
 def main():
