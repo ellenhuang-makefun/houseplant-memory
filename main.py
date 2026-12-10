@@ -1,8 +1,8 @@
 import os
 ENTRY = (
-    "Thank you for misting your face beside me; "
-    "the two drops that missed were "
-    "the highlight of my week."
+    "You feed your sourdough every morning "
+    "and call me low-maintenance; one of us is bread, "
+    "and somehow it gets breakfast."
 )
 
 def main():
